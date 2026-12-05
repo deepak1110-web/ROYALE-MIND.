@@ -1,0 +1,14 @@
+{
+  "source": "teacher_demonstrations",
+  "dataset_path": "datasets\\teacher_demos.npz",
+  "episodes": 48,
+  "total_samples": 6094,
+  "deploy_samples": 1564,
+  "wait_samples": 4530,
+  "strategy_wins": {
+    "balanced": 15,
+    "defensive": 14,
+    "offensive": 4,
+    "resource": 15
+  }
+}
